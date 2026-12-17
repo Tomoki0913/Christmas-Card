@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head lang="ja">
+        <meta charset="UFT-8">
+        <title>Christmas Card</title>
+        <script type="text/javascript" async src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
+        <style>
+            .equation {font-size: 20px;}
+            .image {
+                display: block;
+                margin: 0 auto;
+            }
+        </style>
+    </head>
+    <body>
+        <p>クリスマスカードの数式</p>
+        <p class="equation">$$y = \frac{ \log_e{ \frac{X}{m} - as } }{ r^2 }$$</p>
+        <p>を変形してみよう。</p>
+
+        <br>
+
+        <p>①両辺に\(r^2\)をかけると...</p>
+        <p class="equation">$$r^2 y = \log_e{ \frac{X}{m} - as } $$</p>    
+
+        <p>②対数の性質を用いて、変形すると...</p>
+        <p class="equation">$$e^{r^2 y} = \frac{X}{m} - as $$</p>
+
+        <p>③両辺に\(m\)をかけると...</p>
+        <p class="equation">$$m e^{r^2 y} = X - mas $$</p>
+
+        <p>④\(r^2\)を指数を使わずに表すと...</p>
+        <p class="equation">$$ me^{rry} = X - mas $$</p>
+
+        <img class="image" src="Merry Christmas.webp" alt="メリクリ～！" width="400" >
+    </body>
+</html>
